@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Привет, я Вадим
 
-<!--
-**VadimZerocoderov/VadimZerocoderov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Изучаю AI и проектную деятельность.  
+На GitHub публикую результаты обучения и практики.  
 
-Here are some ideas to get you started:
+## Опыт и интересы
+- 💻 Программирование (Python, Zerocode инструменты)  
+- 🤖 AI-ассистенты (Telegram, сайты, Cursor AI, OpenAI)  
+- 🎬 Нейровидео и видеомонтаж (Hailuo AI, Genmo, Kandinsky, Pictory)  
+- 🎨 Генерация изображений (Tensor Art, Шедеврум, Leonardo AI, Stable Diffusion)  
+- 🎵 Генерация аудио (Suno, Riffusion, Audiogram, Yandex SpeechKit)  
+- 🔗 Базы знаний и мультиагентные системы (LangChain)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Контакты
+- Telegram: [@твой_ник](https://t.me/твой_ник)  
+- HH.ru: [ссылка на резюме]
