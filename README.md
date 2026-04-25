@@ -12,5 +12,5 @@
 - 🔗 Базы знаний и мультиагентные системы (LangChain)  
 
 ## Контакты
-- Telegram: [@твой_ник](https://t.me/твой_ник)  
-- HH.ru: [ссылка на резюме]
+- Telegram: @vadimalbertvasilyev  
+- HH.ru: (https://irkutsk.hh.ru/resume/6a1a9222ff0b20ef860039ed1f4a774b4f4636)
